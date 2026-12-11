@@ -1,748 +1,791 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atuneros del Sur — Farine et huile de poisson, Dakhla, Maroc</title>
+  <meta name="description" content="Farine et huile de poisson de qualité supérieure, produites à Dakhla au Maroc pour les marchés mondiaux de l’aquaculture, de l’alimentation animale et de la nutrition. Traçabilité de la réception des matières premières jusqu’à l’expédition." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="site.css" />
-</helmet>
 
-<div class="s1">
-
-  <header class="s2">
-    <div class="s3">
-      <a class="s4" href="#top">
-        <img class="s-logo" src="img/logo.png" alt="Atuneros del Sur" />
+  <!-- ===============================
+       HEADER / NAVIGATION
+  ================================ -->
+  <header class="site-header">
+    <div class="site-header__bar">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="images/logo/company-logo.png" alt="Atuneros del Sur" />
       </a>
-      <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
-        <nav class="s7">
-          <a class="s8" href="#company">Entreprise</a>
-          <a class="s8" href="#products">Produits</a>
-          <a class="s8" href="#production">Production</a>
-          <a class="s8" href="#quality">Qualité</a>
-          <a class="s8" href="#certifications">Certifications</a>
-          <a class="s8" href="#sustainability">Durabilité</a>
-          <a class="s8" href="#markets">Marchés</a>
-        <span class="s9">
-          <span class="s10">FR</span>
-          <span class="s11">/</span>
-          <a class="s12" href="Atuneros%20Del%20Sur%20v3.dc.html">EN</a>
+
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__link" href="#company">Entreprise</a>
+        <a class="nav__link" href="#products">Produits</a>
+        <a class="nav__link" href="#production">Production</a>
+        <a class="nav__link" href="#quality">Qualité</a>
+        <a class="nav__link" href="#certifications">Certifications</a>
+        <a class="nav__link" href="#sustainability">Durabilité</a>
+        <a class="nav__link" href="#markets">Marchés</a>
+        <span class="lang">
+          <span class="lang__current">FR</span>
+          <span class="lang__sep">/</span>
+          <a href="index.html">EN</a>
         </span>
-          <a class="s13" href="#contact">Demander un devis</a>
-        </nav>
-      </sc-if>
-      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
-        <button class="s14" onClick="{{ toggleMenu }}" aria-label="Menu">
-          <span class="s15"></span>
-          <span class="s15"></span>
-          <span class="s15"></span>
-        </button>
-      </sc-if>
-    </div>
-    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-      <nav class="s16">
-        <a class="s17" href="#company" onClick="{{ closeMenu }}">Entreprise</a>
-        <a class="s17" href="#products" onClick="{{ closeMenu }}">Produits</a>
-        <a class="s17" href="#production" onClick="{{ closeMenu }}">Production</a>
-        <a class="s17" href="#quality" onClick="{{ closeMenu }}">Qualité</a>
-        <a class="s17" href="#certifications" onClick="{{ closeMenu }}">Certifications</a>
-        <a class="s17" href="#sustainability" onClick="{{ closeMenu }}">Durabilité</a>
-        <a class="s17" href="#markets" onClick="{{ closeMenu }}">Marchés</a>
-        <span class="s18">
-          <span class="s10">FR</span>
-          <a class="s19" href="Atuneros%20Del%20Sur%20v3.dc.html">EN</a>
-        </span>
-        <a class="s20" href="#contact" onClick="{{ closeMenu }}">Demander un devis</a>
+        <a class="btn btn--primary btn--sm" href="pages/contact.html">Demander un devis</a>
       </nav>
-    </sc-if>
+
+      <button class="nav-toggle" data-nav-toggle aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" data-mobile-nav aria-label="Mobile">
+      <a class="mobile-nav__link" href="#company">Entreprise</a>
+      <a class="mobile-nav__link" href="#products">Produits</a>
+      <a class="mobile-nav__link" href="#production">Production</a>
+      <a class="mobile-nav__link" href="#quality">Qualité</a>
+      <a class="mobile-nav__link" href="#certifications">Certifications</a>
+      <a class="mobile-nav__link" href="#sustainability">Durabilité</a>
+      <a class="mobile-nav__link" href="#markets">Marchés</a>
+      <span class="lang">
+        <span class="lang__current">EN</span>
+        <a href="pages/fr.html">EN</a>
+      </span>
+      <a class="btn btn--primary" href="pages/contact.html" style="margin-top:22px">Demander un devis</a>
+    </nav>
   </header>
 
-  <section class="s21" id="top">
-    <sc-for list="{{ heroSlides }}" as="h" hint-placeholder-count="3">
-      <div role="img" aria-label="{{ h.alt }}" style="position:absolute;inset:0;background-image:{{ h.bg }};background-size:cover;background-position:center;opacity:{{ h.opacity }};transition:opacity 1.4s ease"></div>
-    </sc-for>
-    <div class="s22"></div>
+  <main>
 
-    <div class="s23">
-      <p class="s24">
-        <span class="s25"></span>Farine et huile de poisson · Dakhla, Maroc
-      </p>
-      <h1 class="s26">De l’Atlantique à la nutrition mondiale</h1>
-      <p class="s27">Farine et huile de poisson premium, produites au Maroc pour des marchés internationaux exigeants — traçables de la réception de la matière première jusqu’à l’expédition.</p>
-      <div class="s28">
-        <a class="s29" href="#products">Découvrir nos produits</a>
-        <a class="s30" href="#contact">Demander un devis</a>
+    <!-- ===============================
+         HERO
+    ================================ -->
+    <section class="hero" id="top" data-hero data-interval="6000">
+      <div class="hero__media">
+        <img class="is-active" src="images/banners/hero-production-hall.jpeg" alt="Atelier de production de l’usine de Dakhla" />
+        <img src="images/backgrounds/facility-exterior.png" alt="Site d’Atuneros del Sur à Dakhla" />
+        <img src="images/backgrounds/processing-line.png" alt="Ligne de transformation à l’intérieur de l’usine" />
       </div>
-    </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
 
-    <div class="s31">
-      <div class="s32">
-        <sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="3">
-          <sc-if value="{{ d.on }}" hint-placeholder-val="{{ false }}">
-            <button class="s33" onClick="{{ d.select }}" aria-label="Afficher la diapositive"></button>
-          </sc-if>
-          <sc-if value="{{ d.off }}" hint-placeholder-val="{{ true }}">
-            <button class="s34" onClick="{{ d.select }}" aria-label="Afficher la diapositive"></button>
-          </sc-if>
-        </sc-for>
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light">Farine et huile de poisson · Dakhla, Maroc</p>
+        <h1>De l’Atlantique à la nutrition mondiale</h1>
+        <p class="lead hero__lead">
+          Farine et huile de poisson de qualité supérieure, produites au Maroc pour répondre aux exigences des marchés internationaux —
+          avec une traçabilité complète, de la réception des matières premières jusqu’à l’expédition.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="pages/products.html">Découvrir nos produits</a>
+          <a class="btn btn--ghost" href="pages/contact.html">Demander un devis</a>
+        </div>
       </div>
-      <a class="s35" href="#company" aria-label="Défiler vers le contenu">
-        Défiler<span class="s36"></span>
-      </a>
-    </div>
-  </section>
 
-  <section class="s37">
-    <div class="s38">
-      <span class="s39">Certifié</span>
-      <span>Marine Trust</span><span>GMP+</span><span>HACCP</span>
-    </div>
-  </section>
-
-  <section class="s40" id="company">
-    <div class="s41">
-      <div>
-        <p class="s42"><span class="s43"></span>01 / Qui nous sommes</p>
-        <h2 class="s44">Bâtis sur l’Atlantique</h2>
+      <div class="hero__foot">
+        <div class="hero-dots" role="tablist" aria-label="Images principales">
+          <button class="hero-dot is-active" type="button" role="tab" aria-label="Image 1"></button>
+          <button class="hero-dot" type="button" role="tab" aria-label="Image 2"></button>
+          <button class="hero-dot" type="button" role="tab" aria-label="Image 3"></button>
+        </div>
+        <a class="scroll-cue" href="#company">Défiler<span aria-hidden="true"></span></a>
       </div>
-      <p class="s45">Trois choses définissent l’entreprise : l’origine de la matière première, sa transformation et sa destination.</p>
-    </div>
+    </section>
 
-    <div class="s46">
-      <div style="display:flex;width:100%;transform:translateX({{ coOffset }});transition:transform .85s cubic-bezier(.16,1,.3,1)">
-        <sc-for list="{{ coSlides }}" as="s" hint-placeholder-count="3">
-          <div class="s47">
-            <div role="img" aria-label="{{ s.alt }}" style="flex:1 1 min(100%,500px);min-width:0;min-height:clamp(280px,36vw,500px);background-color:#E6E2D9;background-image:{{ s.bg }};background-size:cover;background-position:center"></div>
-            <div class="s48">
-              <span class="s49">{{ s.num }}</span>
-              <h3 class="s50">{{ s.title }}</h3>
-              <p class="s51">{{ s.body }}</p>
-              <span class="s52">{{ s.meta }}</span>
+    <!-- Certification strip -->
+    <section class="cert-strip" aria-label="Certifications">
+      <div class="cert-strip__inner">
+        <span class="cert-strip__label">Certifié selon les normes</span>
+        <span>Marine Trust</span>
+        <span>GMP+</span>
+        <span>HACCP</span>
+      </div>
+    </section>
+
+    <!-- ===============================
+         01 — WHO WE ARE
+    ================================ -->
+    <section class="section" id="company">
+      <div class="shell section-head">
+        <div>
+          <p class="eyebrow">01 / Qui sommes-nous</p>
+          <h2>Ancrés dans l’Atlantique</h2>
+        </div>
+        <p class="intro">
+          Trois éléments définissent notre entreprise : l’origine des matières premières,
+          leur transformation et leur destination.
+        </p>
+      </div>
+
+      <div class="slider" data-slider data-interval="8000">
+        <div class="slider__track">
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/backgrounds/facility-exterior.png" alt="L’usine sur la côte à Dakhla" />
             </div>
-          </div>
-        </sc-for>
-      </div>
-    </div>
-
-    <div class="s53">
-      <div class="s54">
-        <button class="s55" onClick="{{ coPrev }}" aria-label="Chapitre précédent">←</button>
-        <button class="s55" onClick="{{ coNext }}" aria-label="Chapitre suivant">→</button>
-      </div>
-      <div class="s56">
-        <sc-for list="{{ coDots }}" as="d" hint-placeholder-count="3">
-          <sc-if value="{{ d.on }}" hint-placeholder-val="{{ false }}">
-            <button class="s57" onClick="{{ d.select }}">
-              <span class="s58">{{ d.label }}</span>
-              <span class="s59"></span>
-            </button>
-          </sc-if>
-          <sc-if value="{{ d.off }}" hint-placeholder-val="{{ true }}">
-            <button class="s57" onClick="{{ d.select }}">
-              <span class="s60">{{ d.label }}</span>
-              <span class="s61"></span>
-            </button>
-          </sc-if>
-        </sc-for>
-      </div>
-      <a class="s62" href="#contact">Parler à notre équipe export</a>
-    </div>
-  </section>
-
-  <section class="s63" id="products">
-    <div class="s41">
-      <div>
-        <p class="s42"><span class="s43"></span>02 / Produits</p>
-        <h2 class="s64">Deux produits. Une même exigence de qualité.</h2>
-      </div>
-      <p class="s45">Les deux produits sont issus d’un même processus de transformation. Chacun fait l’objet d’un contrôle par lot et est expédié avec son propre certificat d’analyse.</p>
-    </div>
-
-    <sc-for list="{{ productRows }}" as="p" hint-placeholder-count="2">
-      <article class="s65">
-        <div style="order:{{ p.imgOrder }};flex:1 1 min(100%,420px);min-width:0;position:relative;overflow:hidden">
-          <sc-if value="{{ p.hasPhoto }}" hint-placeholder-val="{{ false }}">
-            <div class="s66" role="img" aria-label="{{ p.alt }}" style="width:100%;height:100%;min-height:clamp(300px,38vw,540px);background-image:{{ p.bgImage }};background-size:cover;background-position:center;transition:transform .8s cubic-bezier(.16,1,.3,1)"></div>
-          </sc-if>
-          <sc-if value="{{ p.needsPhoto }}" hint-placeholder-val="{{ false }}">
-            <div class="s67" role="img" aria-label="Placeholder for a high-resolution fish oil product photograph">
-              <span class="s68">Emplacement image<br />Photo produit huile de poisson (haute résolution)</span>
+            <div class="slide__panel">
+              <span class="slide__index">01</span>
+              <h3>Origine marine</h3>
+              <p class="slide__text">Matières premières issues des débarquements locaux de l’Atlantique et de la Méditerranée, réceptionnées fraîches à l’usine et refroidies dans les heures qui suivent.</p>
+              <p class="slide__meta">Flottes locales · débarquements quotidiens</p>
             </div>
-          </sc-if>
-          <span class="s69">{{ p.code }}</span>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/backgrounds/processing-line.png" alt="Ligne de transformation à l’intérieur de l’usine" />
+            </div>
+            <div class="slide__panel">
+              <span class="slide__index">02</span>
+              <h3>Expertise industrielle</h3>
+              <p class="slide__text">Cuisson continue, pressage, séparation et séchage à basse température : une ligne conçue pour préserver la qualité des protéines.</p>
+              <p class="slide__meta">12 étapes contrôlées · 5 phases</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/banners/DAKHLAATLANTIC.jpg" alt="Atelier de production" />
+            </div>
+            <div class="slide__panel">
+              <span class="slide__index">03</span>
+              <h3>Ouverture internationale</h3>
+              <p class="slide__text">Documentation d’exportation, expéditions en vrac ou en conteneurs, et accompagnement des acheteurs recherchant une qualité constante plutôt que des lots ponctuels.</p>
+              <p class="slide__meta">Port de Dakhla · vrac / conteneur</p>
+            </div>
+          </article>
         </div>
 
-        <div style="order:{{ p.txtOrder }};flex:1 1 min(100%,410px);min-width:0;background:#FFFFFF;padding:clamp(28px,3.4vw,54px);display:flex;flex-direction:column">
-          <span class="s70">{{ p.num }}</span>
-          <h3 class="s71">{{ p.name }}</h3>
-          <p class="s72">{{ p.desc }}</p>
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow" type="button" data-slider-prev aria-label="Chapitre précédent">&#8592;</button>
+            <button class="slider-arrow" type="button" data-slider-next aria-label="Chapitre suivant">&#8594;</button>
+          </div>
+          <div class="slider-dots" data-slider-dots>
+            <button class="slider-dot is-active" type="button">01 Origine marine</button>
+            <button class="slider-dot" type="button">02 Expertise industrielle</button>
+            <button class="slider-dot" type="button">03 Ouverture internationale</button>
+          </div>
+          <a class="btn btn--primary" href="pages/contact.html" style="margin-left:auto">Contactez notre équipe export</a>
+        </div>
+      </div>
+    </section>
 
-          <div class="s73">
-            <sc-for list="{{ p.stats }}" as="s" hint-placeholder-count="3">
-              <div class="s74">
-                <span class="s75">{{ s.v }}</span>
-                <span class="s76">{{ s.k }}</span>
-              </div>
-            </sc-for>
+    <!-- ===============================
+         02 — PRODUCTS
+    ================================ -->
+    <section class="section section--paper" id="products">
+      <div class="shell section-head">
+        <div>
+          <p class="eyebrow">02 / Produits</p>
+          <h2>Deux ingrédients. Une même exigence.</h2>
+        </div>
+        <p class="intro">
+          Les deux produits sont fabriqués sur la même ligne, soumis au même contrôle par lot
+          et expédiés avec leur propre certificat d’analyse.
+        </p>
+      </div>
+
+      <!-- Product 01 — fish meal -->
+      <article class="product">
+        <div class="product__media">
+          <img src="images/products/fishmeal-bulk.jpg" alt="Farine de poisson à haute teneur en protéines" />
+          <span class="product__tag">Farine de poisson / protéines marines</span>
+        </div>
+        <div class="product__body">
+          <span class="product__index">01</span>
+          <h3>Farine de poisson à haute teneur en protéines</h3>
+          <p class="body-text" style="margin-top:18px">
+            Une source essentielle de nutriments pour l’aquaculture et l’alimentation du bétail, offrant une excellente digestibilité
+            et un profil optimal en acides aminés. Produite en lots contrôlés et livrée avec une documentation
+            analytique complète.
+          </p>
+
+          <div class="spec-grid">
+            <div class="spec"><span class="spec__value">65–68%</span><span class="spec__key">Protéines</span></div>
+            <div class="spec"><span class="spec__value">10 % max.</span><span class="spec__key">Matières grasses</span></div>
+            <div class="spec"><span class="spec__value">10 % max.</span><span class="spec__key">Humidité</span></div>
           </div>
 
-          <div class="s77">
-            <div class="s78">
-              <span class="s79">Applications</span>
-              <sc-for list="{{ p.uses }}" as="use" hint-placeholder-count="3">
-                <span class="s80">{{ use.name }}</span>
-              </sc-for>
+          <div class="product__lists">
+            <div class="rule-list">
+              <span class="rule-list__label">Applications</span>
+              <span class="rule-list__item">Aliments pour l’aquaculture</span>
+              <span class="rule-list__item">Aliments pour le bétail</span>
+              <span class="rule-list__item">Nutrition animale</span>
             </div>
-            <div class="s78">
-              <span class="s79">Approvisionnement</span>
-              <span class="s81">Conditionnement<span class="s82">{{ p.packaging }}</span></span>
-              <span class="s81">Expédition<span class="s82">{{ p.shipping }}</span></span>
-              <span class="s81">Délai<span class="s82">[Délai]</span></span>
+            <div class="rule-list">
+              <span class="rule-list__label">Approvisionnement</span>
+              <span class="rule-list__item">Conditionnement<span>[Sacs / vrac]</span></span>
+              <span class="rule-list__item">Expédition<span>Vrac / conteneur</span></span>
+              <span class="rule-list__item">Délai de livraison<span>[Délai de livraison]</span></span>
             </div>
           </div>
 
-          <div class="s83">
-            <a class="s84" href="#contact">Demander un devis</a>
-            <a class="s85" href="#contact">Fiche technique</a>
+          <div class="product__actions">
+            <a class="btn btn--primary" href="pages/contact.html">Demander un devis</a>
+            <a class="btn btn--outline" href="pages/contact.html">Télécharger la fiche technique</a>
           </div>
         </div>
       </article>
-    </sc-for>
-  </section>
 
-  <section class="s40" id="production">
-    <div class="s41">
-      <div>
-        <p class="s42"><span class="s43"></span>03 / Production</p>
-        <h2 class="s86">Cinq phases, vues de près</h2>
-      </div>
-      <p class="s45">Douze étapes de contrôle, regroupées en cinq phases, de la réception de la matière première au chargement des produits.</p>
-    </div>
+      <!-- Product 02 — fish oil (photography still to be supplied) -->
+      <article class="product product--reverse">
+        <div class="product__media">
+          <img src="images/products/fish-oil.png" alt="Huile de poisson de qualité supérieure" />
+          <span class="product__tag">Huile de poisson / lipides marins</span>
+        </div>
+        <div class="product__body">
+          <span class="product__index">02</span>
+          <h3>Huile de poisson de qualité supérieure</h3>
+          <p class="body-text" style="margin-top:18px">
+            Extraite de captures marines fraîches et riche en EPA et DHA, elle est destinée aux aliments haut de gamme
+            pour l’aquaculture ainsi qu’aux applications techniques, avec un profil stable en acides gras libres.
+          </p>
 
-    <div class="s46">
-      <div style="display:flex;width:100%;transform:translateX({{ slideOffset }});transition:transform .85s cubic-bezier(.16,1,.3,1)">
-        <sc-for list="{{ slides }}" as="sl" hint-placeholder-count="5">
-          <div class="s47">
-            <div role="img" aria-label="{{ sl.alt }}" style="flex:1 1 min(100%,500px);min-width:0;min-height:clamp(280px,36vw,500px);background-color:#E2EBF2;background-image:{{ sl.bg }};background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:26px">
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:{{ sl.slotColor }};line-height:1.9">{{ sl.slotLabel }}</span>
+          <div class="spec-grid">
+            <div class="spec"><span class="spec__value">3 % max.</span><span class="spec__key">AGL</span></div>
+            <div class="spec"><span class="spec__value">Élevée</span><span class="spec__key">EPA / DHA</span></div>
+            <div class="spec"><span class="spec__value">1 % max.</span><span class="spec__key">Humidité</span></div>
+          </div>
+
+          <div class="product__lists">
+            <div class="rule-list">
+              <span class="rule-list__label">Applications</span>
+              <span class="rule-list__item">Aliments pour l’aquaculture</span>
+              <span class="rule-list__item">Industries de la nutrition</span>
+              <span class="rule-list__item">Usages techniques</span>
             </div>
-            <div class="s48">
-              <span class="s87">{{ sl.num }}</span>
-              <h3 class="s50">{{ sl.title }}</h3>
-              <p class="s51">{{ sl.body }}</p>
-              <span class="s52">{{ sl.meta }}</span>
+            <div class="rule-list">
+              <span class="rule-list__label">Approvisionnement</span>
+              <span class="rule-list__item">Conditionnement<span>[Fût / flexitank]</span></span>
+              <span class="rule-list__item">Expédition<span>Flexitank / fût</span></span>
+              <span class="rule-list__item">Délai de livraison<span>[Délai de livraison]</span></span>
             </div>
           </div>
-        </sc-for>
-      </div>
-    </div>
 
-    <div class="s53">
-      <div class="s54">
-        <button class="s55" onClick="{{ prevSlide }}" aria-label="Phase précédente">←</button>
-        <button class="s55" onClick="{{ nextSlide }}" aria-label="Phase suivante">→</button>
-      </div>
-      <div class="s56">
-        <sc-for list="{{ slideDots }}" as="d" hint-placeholder-count="5">
-          <sc-if value="{{ d.on }}" hint-placeholder-val="{{ false }}">
-            <button class="s88" onClick="{{ d.select }}">
-              <span class="s58">{{ d.num }}</span>
-              <span class="s59"></span>
-            </button>
-          </sc-if>
-          <sc-if value="{{ d.off }}" hint-placeholder-val="{{ true }}">
-            <button class="s88" onClick="{{ d.select }}">
-              <span class="s60">{{ d.num }}</span>
-              <span class="s61"></span>
-            </button>
-          </sc-if>
-        </sc-for>
-      </div>
-      <a class="s62" href="#contact">Organiser une visite d’usine</a>
-    </div>
-  </section>
-
-  <section class="s89" id="quality">
-    <div class="s90">
-      <div class="s91">
-        <div class="s92">
-          <p class="s42"><span class="s43"></span>04 / Qualité et traçabilité</p>
-          <h2 class="s93">Contrôlés à chaque étape, traçables de bout en bout</h2>
-          <p class="s94">La matière première, les produits en cours et le produit fini sont échantillonnés et analysés. Les résultats sont enregistrés par lot : chaque expédition part avec son propre profil documenté.</p>
-          <div class="s95">
-            <div class="s96"><span class="s97">Contrôle par lot</span><span class="s98">Chaque lot est analysé et libéré individuellement.</span></div>
-            <div class="s96"><span class="s97">Régularité</span><span class="s98">Des spécifications constantes d’une commande à l’autre.</span></div>
-            <div class="s96"><span class="s97">Documentation</span><span class="s98">Un certificat d’analyse accompagne chaque expédition.</span></div>
-            <div class="s96"><span class="s97">Référentiels</span><span class="s98">Marine Trust · GMP+ · HACCP</span></div>
+          <div class="product__actions">
+            <a class="btn btn--primary" href="pages/contact.html">Demander un devis</a>
+            <a class="btn btn--outline" href="pages/contact.html">Télécharger la fiche technique</a>
           </div>
         </div>
-        <div class="s99">
-          <img class="s100" src="img/quality-inspection.jpg" alt="Finished fish meal being inspected" />
-        </div>
-      </div>
+      </article>
+    </section>
 
-      <div class="s103">
-        <span class="s104">La chaîne de traçabilité</span>
-        <div class="s105">
-          <span class="s106"></span>
-        </div>
-        <div class="s107">
-          <div><span class="s108">ÉTAPE 01</span><span class="s109">Matière première</span><span class="s110">Référence de débarquement, espèce et heure de réception.</span></div>
-          <div><span class="s108">ÉTAPE 02</span><span class="s109">Lot de production</span><span class="s110">Paramètres de ligne enregistrés tout au long du procédé.</span></div>
-          <div><span class="s108">ÉTAPE 03</span><span class="s109">Analyse laboratoire</span><span class="s110">Échantillonnage et résultats rattachés au lot.</span></div>
-          <div><span class="s108">ÉTAPE 04</span><span class="s109">Produit fini</span><span class="s110">Libération selon la spécification convenue.</span></div>
-          <div><span class="s108">ÉTAPE 05</span><span class="s109">Conditionnement</span><span class="s110">Marquage de lot sur sacs, vrac ou conteneurs.</span></div>
-          <div><span class="s108">ÉTAPE 06</span><span class="s109">Expédition</span><span class="s110">Documents, CoA et détails d’expédition.</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s89" id="certifications">
-    <div class="s90">
-      <div class="s111">
+    <!-- ===============================
+         03 — PRODUCTION
+    ================================ -->
+    <section class="section" id="production">
+      <div class="shell section-head">
         <div>
-          <p class="s42"><span class="s43"></span>05 / Certifications</p>
-          <h2 class="s64">Audités selon des standards internationaux</h2>
+          <p class="eyebrow">03 / Production</p>
+          <h2>Cinq phases au cœur de notre processus</h2>
         </div>
-        <p class="s45">Des certifications indépendantes couvrent l’approvisionnement responsable, la sécurité des aliments pour animaux et la sécurité sanitaire sur l’ensemble du site.</p>
+        <p class="intro">
+          Douze étapes contrôlées, regroupées en cinq phases, de la réception jusqu’au chargement du conteneur.
+        </p>
       </div>
 
-      <div class="s112">
-        <article class="s113">
-          <div class="s114">
-            <span class="s115">01</span>
-            <span class="s116">Approvisionnement responsable</span>
+      <div class="slider" data-slider data-interval="7000">
+        <div class="slider__track">
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/backgrounds/reception-facility.png" alt="Entrée de l’usine Atuneros del Sur" />
+            </div>
+            <div class="slide__panel">
+              <span class="slide__index slide__index--xl">01</span>
+              <h3>Réception</h3>
+              <p class="slide__text">Les débarquements sont pesés, identifiés à l’aide de leur référence de capture et refroidis dans les heures suivant leur arrivée.</p>
+              <p class="slide__meta">Référence de capture · espèce · poids · heure d’arrivée</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/backgrounds/cooking-pressing.jpg" alt="Ligne de cuisson et de pressage" />
+            </div>
+            <div class="slide__panel">
+              <span class="slide__index slide__index--xl">02</span>
+              <h3>Cuisson et pressage</h3>
+              <p class="slide__text">La cuisson à la vapeur coagule les protéines ; le pressage sépare le tourteau solide de la fraction liquide.</p>
+              <p class="slide__meta">Température de cuisson · temps de séjour · humidité du tourteau</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media"><img src="images/backgrounds/separation.jpg" alt="Séparation hall with centrifuge and tanks" /></div>
+            <div class="slide__panel">
+              <span class="slide__index slide__index--xl">03</span>
+              <h3>Séparation</h3>
+              <p class="slide__text">La décantation et la centrifugation séparent le liquide en huile épurée, eau et particules solides fines : c’est à cette étape que la ligne se divise en deux.</p>
+              <p class="slide__meta">Réglages du séparateur · rendements des fractions</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media">
+              <img src="images/backgrounds/drying-refining.jpg" alt="Ligne de séchage et de raffinage" />
+            </div>
+            <div class="slide__panel">
+              <span class="slide__index slide__index--xl">04</span>
+              <h3>Séchage et raffinage</h3>
+              <p class="slide__text">Séchage à basse température et broyage pour la fraction solide ; purification et stabilisation pour la fraction huileuse.</p>
+              <p class="slide__meta">Humidité finale · granulométrie · acides gras libres</p>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__media"><img src="images/backgrounds/control-shipment.jpg" alt="Big bags conditionnés et prêts à être expédiés" /></div>
+            <div class="slide__panel">
+              <span class="slide__index slide__index--xl">05</span>
+              <h3>Contrôle et expédition</h3>
+              <p class="slide__text">Validation par le laboratoire, conditionnement avec identification du lot, stockage contrôlé et chargement pour expédition depuis Dakhla.</p>
+              <p class="slide__meta">Résultats d’analyse · certificat d’analyse · identification du lot · date de chargement</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow" type="button" data-slider-prev aria-label="Phase précédente">&#8592;</button>
+            <button class="slider-arrow" type="button" data-slider-next aria-label="Phase suivante">&#8594;</button>
           </div>
-          <h3 class="s117">Marine Trust</h3>
-          <p class="s118">Le standard mondial des ingrédients marins issus d’un approvisionnement et d’une production responsables, couvrant l’origine de la matière première et les pratiques d’usine.</p>
-          <span class="s119">Certificat n° [XXXXX]</span>
-        </article>
-        <article class="s113">
-          <div class="s114">
-            <span class="s115">02</span>
-            <span class="s116">Sécurité des aliments pour animaux</span>
+          <div class="slider-dots" data-slider-dots>
+            <button class="slider-dot is-active" type="button">01</button>
+            <button class="slider-dot" type="button">02</button>
+            <button class="slider-dot" type="button">03</button>
+            <button class="slider-dot" type="button">04</button>
+            <button class="slider-dot" type="button">05</button>
           </div>
-          <h3 class="s117">GMP+</h3>
-          <p class="s118">Assurance de la sécurité des aliments pour animaux en production, stockage et transport — le référentiel exigé par la plupart des acheteurs européens.</p>
-          <span class="s119">Certificat n° [XXXXX]</span>
-        </article>
-        <article class="s113">
-          <div class="s114">
-            <span class="s115">03</span>
-            <span class="s116">Sécurité sanitaire</span>
-          </div>
-          <h3 class="s117">HACCP</h3>
-          <p class="s118">Analyse des dangers et points critiques pour leur maîtrise, appliqués sur toute la ligne, avec une surveillance documentée à chaque point de contrôle.</p>
-          <span class="s119">Certificat n° [XXXXX]</span>
-        </article>
+          <a class="btn btn--primary" href="pages/contact.html" style="margin-left:auto">Organiser une visite de l’usine</a>
+        </div>
       </div>
+    </section>
 
-      <div class="s120">
-        <span class="s121">Les certificats et les rapports d’audit sont disponibles sur demande.</span>
-        <a class="s122" href="#contact">Demander les certificats</a>
-      </div>
-    </div>
-  </section>
+    <!-- ===============================
+         04 — QUALITY & TRACEABILITY
+    ================================ -->
+    <section class="section section--paper" id="quality">
+      <div class="shell">
+        <div class="split">
+          <div class="split__col">
+            <p class="eyebrow">04 / Qualité et traçabilité</p>
+            <h2>Un contrôle à chaque étape, une traçabilité de bout en bout</h2>
+            <p class="body-text" style="margin-top:26px;max-width:48ch">
+              Les matières premières, les produits en cours de fabrication et les produits finis sont échantillonnés et analysés.
+              Les résultats sont enregistrés par lot, afin que chaque expédition soit accompagnée de son propre
+              dossier de traçabilité.
+            </p>
 
-  <section class="s123" id="sustainability">
-    <img class="s124" src="img/facility.png" alt="" aria-hidden="true" />
-    <div class="s125"></div>
-    <div class="s126">
-      <p class="s127"><span class="s128"></span>06 / Durabilité</p>
-      <h2 class="s129">Valoriser davantage la ressource marine</h2>
-      <div class="s130">
-        <div><span class="s131">Optimisation de la ressource</span><span class="s132">Une plus grande part de chaque débarquement convertie en protéines et huile valorisables.</span></div>
-        <div><span class="s131">Valorisation des coproduits</span><span class="s132">Les coproduits de transformation sont récupérés plutôt que rejetés.</span></div>
-        <div><span class="s131">Approvisionnement responsable</span><span class="s132">Matière première issue des flottes locales, dans le cadre de la réglementation nationale des pêches.</span></div>
-        <div><span class="s131">Transformation efficiente</span><span class="s132">Consommation d’énergie et d’eau maîtrisée sur toute la ligne.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s40">
-    <div class="s41">
-      <div>
-        <p class="s42"><span class="s43"></span>07 / Applications</p>
-        <h2 class="s64">Où nos ingrédients sont utilisés</h2>
-      </div>
-      <p class="s45">Six secteurs, chacun avec ses propres spécifications, sa documentation et ses besoins d’emballage.</p>
-    </div>
-
-    <div class="s46">
-      <div style="display:flex;width:100%;transform:translateX({{ appOffset }});transition:transform .85s cubic-bezier(.16,1,.3,1)">
-        <sc-for list="{{ appSlides }}" as="a" hint-placeholder-count="6">
-          <div class="s47">
-            <div class="s48">
-              <div class="s114">
-                <span class="s49">{{ a.num }}</span>
-                <span class="s133">{{ a.product }}</span>
+            <div class="fact-grid">
+              <div class="fact">
+                <span class="fact__title">Contrôle des lots</span>
+                <span class="fact__text">Chaque lot est analysé et validé individuellement.</span>
               </div>
-              <h3 class="s134">{{ a.name }}</h3>
-              <p class="s135">{{ a.body }}</p>
-              <a class="s136" href="#contact">Discuter de cette application</a>
-            </div>
-            <div class="s137" role="img" aria-label="{{ a.alt }}" style="background-image:{{ a.bgImage }};background-size:{{ a.bgSize }};background-position:center">
-              <sc-if value="{{ a.needsPhoto }}" hint-placeholder-val="{{ true }}">
-                <span class="s138">Emplacement image — {{ a.name }}</span>
-              </sc-if>
+              <div class="fact">
+                <span class="fact__title">Constance</span>
+                <span class="fact__text">Des spécifications constantes d’une commande à l’autre.</span>
+              </div>
+              <div class="fact">
+                <span class="fact__title">Documentation</span>
+                <span class="fact__text">Un certificat d’analyse accompagne chaque expédition.</span>
+              </div>
+              <div class="fact">
+                <span class="fact__title">Normes</span>
+                <span class="fact__text">Marine Trust · GMP+ · HACCP</span>
+              </div>
             </div>
           </div>
-        </sc-for>
-      </div>
-    </div>
 
-    <div class="s53">
-      <div class="s54">
-        <button class="s55" onClick="{{ appPrev }}" aria-label="Application précédente">←</button>
-        <button class="s55" onClick="{{ appNext }}" aria-label="Application suivante">→</button>
-      </div>
-      <div class="s139">
-        <sc-for list="{{ appDots }}" as="d" hint-placeholder-count="6">
-          <sc-if value="{{ d.on }}" hint-placeholder-val="{{ false }}">
-            <button class="s140" onClick="{{ d.select }}">
-              <span class="s141">{{ d.label }}</span>
-              <span class="s59"></span>
-            </button>
-          </sc-if>
-          <sc-if value="{{ d.off }}" hint-placeholder-val="{{ true }}">
-            <button class="s140" onClick="{{ d.select }}">
-              <span class="s142">{{ d.label }}</span>
-              <span class="s61"></span>
-            </button>
-          </sc-if>
-        </sc-for>
-      </div>
-      <a class="s62" href="#contact">Discuter de votre application</a>
-    </div>
-  </section>
-
-  <section class="s89" id="markets">
-    <div class="s143">
-      <div class="s144">
-        <p class="s42"><span class="s43"></span>08 / Marchés mondiaux</p>
-        <h2 class="s145">De la côte atlantique marocaine aux marchés mondiaux</h2>
-        <p class="s146">Le port de Tanger Med relie notre production aux principales routes maritimes de la Méditerranée et au-delà. Les formats d’expédition, les Incoterms et les documents requis sont définis par contrat.</p>
-        <div class="s147">
-          <div class="s148"><span class="s149">Marchés d’exportation desservis</span><span class="s150">[Marchés d’export]</span></div>
-          <div class="s148"><span class="s149">Formats d’expédition</span><span class="s82">Vrac / conteneurisé</span></div>
-          <div class="s148"><span class="s149">Port de chargement</span><span class="s82">Tanger Med, Maroc</span></div>
-          <div class="s148"><span class="s149">Incoterms</span><span class="s150">[Incoterms proposés]</span></div>
-        </div>
-      </div>
-      <div class="s151" style="background-image:url(img/tanger-med-port.jpg);background-size:cover;background-position:center" role="img" aria-label="Vue aérienne du port de Tanger Med"></div>
-    </div>
-  </section>
-
-  <section class="s152">
-    <div class="s90">
-      <p class="s42"><span class="s43"></span>09 / Partenariat</p>
-      <h2 class="s153">Pourquoi les acheteurs travaillent avec nous</h2>
-      <div class="s154">
-        <div class="s155"><span class="s156">Approvisionnement fiable</span><span class="s157">Des volumes de production planifiés et convenus à l’avance.</span></div>
-        <div class="s155"><span class="s156">Qualité constante</span><span class="s157">Des spécifications stables sur les commandes récurrentes.</span></div>
-        <div class="s155"><span class="s156">Production traçable</span><span class="s157">Des enregistrements par lot, de la matière première à l’expédition.</span></div>
-        <div class="s155"><span class="s156">Expertise marine</span><span class="s157">Une équipe qui maîtrise le comportement de la matière première et les rendements.</span></div>
-        <div class="s155"><span class="s156">Partenariats flexibles</span><span class="s157">Commandes ponctuelles ou contrats à long terme, adaptés à vos besoins.</span></div>
-        <div class="s155"><span class="s156">Logistique internationale</span><span class="s157">Formalités douanières, documentation et chargement pris en charge depuis Dakhla.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="s158" id="contact">
-    <div class="s159">
-      <div class="s160">
-        <p class="s127"><span class="s128"></span>10 / Contact</p>
-        <h2 class="s161">Parler à notre équipe export</h2>
-        <p class="s162">Indiquez-nous le produit, le volume, le port de destination et la spécification souhaitée. Nous répondons sous un jour ouvré.</p>
-        <div class="s163">
-          <div class="s164"><span class="s165">Adresse</span><span class="s166">Zone industrielle Essalam, BP 510 – Dakhla</span></div>
-          <div class="s164"><span class="s165">Téléphone</span><span class="s166">[Numéro de téléphone]</span></div>
-          <div class="s164"><span class="s165">E-mail</span><a class="s167" href="mailto:contact@atunerosdelsur.com">contact@atunerosdelsur.com</a></div>
-        </div>
-      </div>
-
-      <div class="s168">
-        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
-          <div class="s169">
-            <span class="s170">Merci.</span>
-            <p class="s171">Votre demande a bien été enregistrée. Notre service export vous répondra sous un jour ouvré.</p>
-            <button class="s172" onClick="{{ resetForm }}">Envoyer une autre demande</button>
+          <div class="split__col quality__media">
+            <img src="images/products/quality-inspection.jpg" alt="Farine de poisson finie en cours de contrôle" />
           </div>
-        </sc-if>
-        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
-          <form class="s173" id="contactForm" onSubmit="{{ onSubmit }}">
-            <div class="s174">
-              <label class="s175">
-                <span class="s176">Nom</span>
-                <input class="s177" type="text" name="name" required="required" placeholder="Nom complet" />
-              </label>
-              <label class="s175">
-                <span class="s176">Entreprise</span>
-                <input class="s177" type="text" name="company" placeholder="Nom de l’entreprise" />
-              </label>
-            </div>
-            <div class="s174">
-              <label class="s175">
-                <span class="s176">E-mail</span>
-                <input class="s177" type="email" name="email" required="required" placeholder="you@company.com" />
-              </label>
-              <label class="s175">
-                <span class="s176">Produit</span>
-                <select class="s178" name="product">
-                  <option value="meal">Farine de poisson</option>
-                  <option value="oil">Huile de poisson</option>
-                  <option value="both">Les deux</option>
-                </select>
-              </label>
-            </div>
-            <label class="s175">
-              <span class="s176">Volume et destination</span>
-              <input class="s177" type="text" name="subject" required="required" placeholder="Ex. : 24 t — port de destination" />
-            </label>
-            <label class="s175">
-              <span class="s176">Message</span>
-              <textarea class="s179" name="message" rows="4" required="required" placeholder="Spécifications, délais, Incoterms…"></textarea>
-            </label>
-            <button class="s180" type="submit">Envoyer la demande</button>
-          </form>
-        </sc-if>
-      </div>
-    </div>
-  </section>
+        </div>
 
-  <footer class="s181">
-    <div class="s182">
+        <!-- Traceability chain -->
+        <div class="trace">
+          <span class="meta">La chaîne de traçabilité</span>
+          <div class="trace__rule"><span aria-hidden="true"></span></div>
+          <div class="trace__grid">
+            <div>
+              <span class="trace__step-no">ÉTAPE 01</span>
+              <span class="trace__step-title">Matière première</span>
+              <span class="trace__step-text">Référence du débarquement, espèce et heure de réception.</span>
+            </div>
+            <div>
+              <span class="trace__step-no">ÉTAPE 02</span>
+              <span class="trace__step-title">Lot de production</span>
+              <span class="trace__step-text">Paramètres de la ligne enregistrés tout au long du processus.</span>
+            </div>
+            <div>
+              <span class="trace__step-no">ÉTAPE 03</span>
+              <span class="trace__step-title">Analyse en laboratoire</span>
+              <span class="trace__step-text">Échantillonnage et résultats associés au lot.</span>
+            </div>
+            <div>
+              <span class="trace__step-no">ÉTAPE 04</span>
+              <span class="trace__step-title">Produit fini</span>
+              <span class="trace__step-text">Validation selon les spécifications convenues.</span>
+            </div>
+            <div>
+              <span class="trace__step-no">ÉTAPE 05</span>
+              <span class="trace__step-title">Conditionnement</span>
+              <span class="trace__step-text">Identification du lot sur les sacs, en vrac ou dans les conteneurs.</span>
+            </div>
+            <div>
+              <span class="trace__step-no">ÉTAPE 06</span>
+              <span class="trace__step-title">Expédition</span>
+              <span class="trace__step-text">Documents, certificat d’analyse et détails d’expédition.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         05 — CERTIFICATIONS
+    ================================ -->
+    <section class="section section--paper" id="certifications">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">05 / Certifications</p>
+            <h2>Audités selon les normes internationales</h2>
+          </div>
+          <p class="intro">
+            Les certifications indépendantes couvrent l’approvisionnement responsable, la sécurité des aliments pour animaux
+            et la gestion de la sécurité sanitaire sur l’ensemble du site.
+          </p>
+        </div>
+
+        <div class="tile-grid">
+          <article class="tile">
+            <div class="tile__head">
+              <span class="tile__index">01</span>
+              <span class="tile__scope">Approvisionnement responsable</span>
+            </div>
+            <h3>Marine Trust</h3>
+            <p class="tile__text">La norme internationale pour les ingrédients marins issus d’un approvisionnement et d’une production responsables, couvrant l’origine des matières premières et les pratiques de l’usine.</p>
+            <span class="tile__foot">N° de certificat [XXXXX]</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile__head">
+              <span class="tile__index">02</span>
+              <span class="tile__scope">Sécurité des aliments pour animaux</span>
+            </div>
+            <h3>GMP+</h3>
+            <p class="tile__text">Garantie de la sécurité des aliments pour animaux tout au long de la production, du stockage et du transport : un référentiel exigé par la plupart des acheteurs européens auprès de leurs fournisseurs.</p>
+            <span class="tile__foot">N° de certificat [XXXXX]</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile__head">
+              <span class="tile__index">03</span>
+              <span class="tile__scope">Sécurité sanitaire des aliments</span>
+            </div>
+            <h3>HACCP</h3>
+            <p class="tile__text">Analyse des dangers et maîtrise des points critiques appliquées tout au long de la ligne, avec un suivi documenté à chaque point de contrôle.</p>
+            <span class="tile__foot">N° de certificat [XXXXX]</span>
+          </article>
+        </div>
+
+        <div class="split" style="align-items:center;justify-content:space-between;margin-top:36px">
+          <p class="note" style="max-width:48ch">Les certificats et rapports d’audit sont disponibles sur demande auprès des acheteurs.</p>
+          <a class="btn btn--primary" href="pages/contact.html">Demander les certificats</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         06 — SUSTAINABILITY
+    ================================ -->
+    <section class="sustainability" id="sustainability">
+      <img src="images/backgrounds/facility-exterior.png" alt="" aria-hidden="true" />
+      <div class="sustainability__scrim" aria-hidden="true"></div>
+      <div class="sustainability__content">
+        <p class="eyebrow eyebrow--light">06 / Durabilité</p>
+        <h2>Valoriser davantage les ressources marines</h2>
+        <div class="pillars">
+          <div>
+            <span class="pillar__title">Optimisation des ressources</span>
+            <span class="pillar__text">Une plus grande part de chaque débarquement transformée en protéines et en huile valorisables.</span>
+          </div>
+          <div>
+            <span class="pillar__title">Valorisation des coproduits</span>
+            <span class="pillar__text">Les coproduits de transformation sont récupérés plutôt que jetés.</span>
+          </div>
+          <div>
+            <span class="pillar__title">Approvisionnement responsable</span>
+            <span class="pillar__text">Matières premières provenant de flottes locales, dans le respect de la réglementation nationale des pêches.</span>
+          </div>
+          <div>
+            <span class="pillar__title">Transformation efficace</span>
+            <span class="pillar__text">La consommation d’énergie et d’eau est maîtrisée sur l’ensemble de la ligne.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         07 — APPLICATIONS
+    ================================ -->
+    <section class="section" id="applications">
+      <div class="shell section-head">
+        <div>
+          <p class="eyebrow">07 / Applications</p>
+          <h2>Les applications de nos ingrédients</h2>
+        </div>
+        <p class="intro">Six secteurs d’activité, chacun avec ses propres exigences en matière de spécifications, de documentation et de conditionnement.</p>
+      </div>
+
+      <div class="slider" data-slider data-interval="6500">
+        <div class="slider__track">
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">01</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Farine + huile</span>
+              </div>
+              <h3>Aquaculture</h3>
+              <p class="slide__text">Des sources de protéines et de lipides de référence dans l’alimentation des espèces marines et d’eau douce, favorisant la croissance et l’efficacité alimentaire.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/products/aquaculture.jpg" alt="Aquaculture" /></div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">02</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Farine</span>
+              </div>
+              <h3>Alimentation animale</h3>
+              <p class="slide__text">Des protéines hautement digestibles pour les aliments destinés aux volailles, aux ruminants et aux porcs, où l’équilibre en acides aminés et l’appétence sont essentiels.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/products/animal-feed.jpg" alt="Alimentation animale" /></div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">03</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Farine + huile</span>
+              </div>
+              <h3>Nutrition animale</h3>
+              <p class="slide__text">Des protéines marines et des lipides oméga-3 utilisés dans les formulations haut de gamme d’aliments secs et humides pour animaux de compagnie.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/products/pet-nutrition.jpeg" alt="Nutrition animale" /></div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">04</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Farine</span>
+              </div>
+              <h3>Agriculture</h3>
+              <p class="slide__text">Des apports d’azote organique et des amendements de sol issus de fractions de protéines marines.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/backgrounds/agriculture.jpg" alt="Terres agricoles cultivées avec des tracteurs" /></div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">05</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Huile</span>
+              </div>
+              <h3>Industries de la nutrition</h3>
+              <p class="slide__text">Des lipides marins raffinés utilisés comme matières premières pour des applications nutritionnelles à base d’EPA et de DHA, selon les spécifications.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/backgrounds/nutritional-industries.jpg" alt="Analyse en laboratoire of nutritional samples" /></div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__panel">
+              <div class="slide__head">
+                <span class="slide__index">06</span>
+                <span class="tile__scope" style="color:rgba(255,255,255,.65)">Huile</span>
+              </div>
+              <h3>Applications industrielles</h3>
+              <p class="slide__text">Usages techniques des huiles marines et des fractions protéiques dans différentes chaînes d’approvisionnement industrielles.</p>
+              <a class="btn btn--light" href="pages/contact.html" style="align-self:flex-start;margin-top:30px">Discuter de cette application</a>
+            </div>
+            <div class="slide__media"><img src="images/backgrounds/industrial-applications.jpg" alt="Big bags d’ingrédients marins dans un entrepôt" /></div>
+          </article>
+        </div>
+
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow" type="button" data-slider-prev aria-label="Application précédente">&#8592;</button>
+            <button class="slider-arrow" type="button" data-slider-next aria-label="Application suivante">&#8594;</button>
+          </div>
+          <div class="slider-dots" data-slider-dots>
+            <button class="slider-dot is-active" type="button">01 Aquaculture</button>
+            <button class="slider-dot" type="button">02 Alimentation animale</button>
+            <button class="slider-dot" type="button">03 Nutrition animale</button>
+            <button class="slider-dot" type="button">04 Agriculture</button>
+            <button class="slider-dot" type="button">05 Nutrition</button>
+            <button class="slider-dot" type="button">06 Industrie</button>
+          </div>
+          <a class="btn btn--primary" href="pages/contact.html" style="margin-left:auto">Parlons de votre application</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         08 — GLOBAL MARKETS
+    ================================ -->
+    <section class="section section--paper" id="markets">
+      <div class="shell split" style="align-items:center">
+        <div class="split__col">
+          <p class="eyebrow">08 / Marchés internationaux</p>
+          <h2 style="max-width:15ch">De la côte atlantique marocaine aux marchés internationaux</h2>
+          <p class="body-text" style="margin-top:24px">
+            Le port de Tanger Med relie notre production aux routes maritimes de la Méditerranée
+            et au-delà. Les modalités d’expédition, les Incoterms et la documentation sont définis dans chaque contrat.
+          </p>
+
+          <div class="spec-list">
+            <div class="spec-list__row">Marchés d’exportation desservis<span class="spec-list__value spec-list__value--accent">[Marchés d’exportation]</span></div>
+            <div class="spec-list__row">Modes d’expédition<span class="spec-list__value">Vrac / conteneurs</span></div>
+            <div class="spec-list__row">Port de chargement<span class="spec-list__value">Tanger Med, Maroc</span></div>
+            <div class="spec-list__row">Incoterms<span class="spec-list__value spec-list__value--accent">[Incoterms proposés]</span></div>
+          </div>
+        </div>
+
+        <div class="split__col markets__media"><img src="images/banners/tanger-med-port.jpg" alt="Vue aérienne du port de Tanger Med" /></div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         09 — PARTNERSHIP
+    ================================ -->
+    <section class="section" id="partnership">
+      <div class="shell">
+        <p class="eyebrow">09 / Partenariat</p>
+        <h2 style="max-width:16ch;margin-bottom:clamp(36px,4.6vw,64px)">Pourquoi nos clients nous font confiance</h2>
+
+        <div class="benefits">
+          <div class="benefit">
+            <span class="benefit__title">Approvisionnement fiable</span>
+            <span class="benefit__text">Volumes de production planifiés et convenus avant le début de la saison.</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit__title">Qualité constante</span>
+            <span class="benefit__text">Des spécifications constantes pour toutes les commandes récurrentes.</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit__title">Production traçable</span>
+            <span class="benefit__text">Suivi des lots depuis les matières premières jusqu’à l’expédition.</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit__title">Expertise marine</span>
+            <span class="benefit__text">Une équipe qui maîtrise le comportement des matières premières et les rendements.</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit__title">Partenariats flexibles</span>
+            <span class="benefit__text">Lots ponctuels ou contrats à long terme, adaptés à votre programme.</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit__title">Logistique internationale</span>
+            <span class="benefit__text">Formalités douanières, documentation et chargement pris en charge depuis Dakhla.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================
+         10 — CONTACT (short call to action; full form on pages/contact.html)
+    ================================ -->
+    <section class="section contact" id="contact">
+      <div class="shell split" style="align-items:center;justify-content:space-between">
+        <div class="split__col">
+          <p class="eyebrow eyebrow--light">10 / Contact</p>
+          <h2>Contactez notre équipe export</h2>
+          <p class="body-text" style="margin-top:24px;max-width:44ch">
+            Indiquez-nous le produit, le volume, le port de destination et les spécifications souhaitées.
+            Nous vous répondrons sous un jour ouvrable.
+          </p>
+        </div>
+        <div class="split__col">
+          <div class="contact__details">
+            <div class="contact__row">
+              <span class="contact__label">Adresse</span>
+              <span class="contact__value">Zone Industrielle Essalam, Bp 510 - Dakhla</span>
+            </div>
+            <div class="contact__row">
+              <span class="contact__label">Téléphone</span>
+              <span class="contact__value">[Numéro de téléphone de l’entreprise]</span>
+            </div>
+            <div class="contact__row">
+              <span class="contact__label">E-mail</span>
+              <a class="contact__value" href="mailto:contact@atunerosdelsur.com">contact@atunerosdelsur.com</a>
+            </div>
+          </div>
+          <a class="btn btn--light" href="pages/contact.html" style="margin-top:30px">Ouvrir le formulaire de demande</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===============================
+       FOOTER
+  ================================ -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
       <div>
-        <span class="s183"><span class="s184"></span>Atuneros del Sur</span>
-        <p class="s185">Farine et huile de poisson produites à Dakhla, au Maroc, pour les marchés internationaux de l’alimentation animale et de la nutrition.</p>
+        <span class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">Atuneros del Sur</span>
+        </span>
+        <p class="site-footer__about">
+          Farine et huile de poisson produites à Dakhla, au Maroc, pour les marchés mondiaux de l’alimentation animale et de la nutrition.
+        </p>
       </div>
       <div>
-        <span class="s186">Entreprise</span>
-        <div class="s187">
-          <a class="s188" href="#company">Qui nous sommes</a>
-          <a class="s188" href="#production">Production</a>
-          <a class="s188" href="#sustainability">Durabilité</a>
+        <span class="site-footer__heading">Entreprise</span>
+        <div class="site-footer__links">
+          <a href="pages/about.html">Qui sommes-nous</a>
+          <a href="#production">Production</a>
+          <a href="#sustainability">Durabilité</a>
         </div>
       </div>
       <div>
-        <span class="s186">Produits</span>
-        <div class="s187">
-          <a class="s188" href="#products">Farine de poisson</a>
-          <a class="s188" href="#products">Huile de poisson</a>
-          <a class="s188" href="#markets">Marchés mondiaux</a>
+        <span class="site-footer__heading">Produits</span>
+        <div class="site-footer__links">
+          <a href="pages/products.html">Farine de poisson</a>
+          <a href="pages/products.html">Huile de poisson</a>
+          <a href="#markets">Marchés internationaux</a>
         </div>
       </div>
       <div>
-        <span class="s186">Contact</span>
-        <div class="s187">
-          <span class="s189">Zone industrielle Essalam, BP 510 – Dakhla</span>
-          <a class="s188" href="mailto:contact@atunerosdelsur.com">contact@atunerosdelsur.com</a>
-          <a class="s190" href="#contact">Devenir partenaire →</a>
+        <span class="site-footer__heading">Contact</span>
+        <div class="site-footer__links">
+          <span>Zone Industrielle Essalam, Bp 510 - Dakhla</span>
+          <a href="mailto:contact@atunerosdelsur.com">contact@atunerosdelsur.com</a>
+          <a class="is-accent" href="pages/contact.html">Devenir partenaire &#8594;</a>
         </div>
       </div>
     </div>
-    <div class="s191">
-      <span>© 2026 Atuneros del Sur</span>
+    <div class="site-footer__base">
+      <span>&copy; 2026 Atuneros del Sur</span>
       <span>Marine Trust · GMP+ · HACCP</span>
     </div>
   </footer>
-</div>
 
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;heroInterval&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:6,&quot;min&quot;:3,&quot;max&quot;:12,&quot;step&quot;:1,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hero&quot;}}">
-const HERO = [
-  ['img/plant-wide.jpeg', 'Hall de production de l’usine de Dakhla'],
-  ['img/facility.png', 'Site Atuneros del Sur à Dakhla'],
-  ['img/plant.png', 'Ligne de transformation dans l’usine']
-];
-
-const CHAPTERS = [
-  ['01', 'Origine marine', 'Matière première issue des débarquements locaux de l’Atlantique et de la Méditerranée, reçue fraîche à l’usine et réfrigérée en quelques heures.', 'Flottes locales · débarquements quotidiens', 'img/facility.png', 'L’usine sur la côte à Dakhla'],
-  ['02', 'Expertise industrielle', 'Cuisson continue, pressage, séparation et séchage à basse température — une ligne conçue pour préserver la qualité protéique.', '12 étapes contrôlées · 5 phases', 'img/plant.png', 'Ligne de transformation dans l’usine'],
-  ['03', 'Ouverture internationale', 'Documentation d’export, expédition en vrac ou en conteneur, et des acheteurs qui recherchent la régularité plutôt que des lots ponctuels.', 'Port de Dakhla · vrac / conteneur', 'img/plant-wide.jpeg', 'Hall de production']
-];
-
-const PHASES = [
-  ['Réception', 'Les débarquements sont pesés, identifiés par leur référence de capture et réfrigérés dans les heures suivant leur arrivée.', 'Référence de capture · espèce · poids · heure d’arrivée', 'img/reception-facility.png', 'Entrée de l’usine Atuneros del Sur'],
-  ['Cuisson & pressage', 'La cuisson à la vapeur coagule les protéines. Le pressage sépare ensuite la fraction solide de la fraction liquide.', 'Température de cuisson · temps de séjour · humidité du gâteau', 'img/cooking-pressing.jpg', 'Ligne de cuisson et de pressage'],
-  ['Séparation', 'La décantation et la centrifugation séparent la phase liquide en huile, eau et particules fines. C’est à cette étape que le procédé se divise en deux flux.', 'Réglages séparateur · rendements par flux', 'img/separation.jpg', 'Gros plan séparateur / centrifugeuse'],
-  ['Séchage & raffinage', 'La fraction solide est séchée à basse température puis broyée. L’huile est, quant à elle, clarifiée et stabilisée.', 'Humidité en sortie · granulométrie · acides gras libres', 'img/drying-refining.jpg', 'Ligne de séchage et de raffinage'],
-  ['Contrôle & expédition', 'Après validation par le laboratoire, les produits sont conditionnés et marqués par lot, puis stockés dans des conditions contrôlées avant leur expédition depuis Dakhla.', 'Résultats d’analyse · CoA · marquage de lot · date de chargement', '', 'Photographie conditionnement / chargement']
-];
-
-const PRODUCTS = [
-  {
-    name: 'Farine de poisson à haute teneur en protéines',
-    code: 'Farine de poisson / protéine marine',
-    img: 'img/fishmeal.jpg',
-    alt: 'Farine de poisson à haute teneur en protéines',
-    desc: 'Une source essentielle de nutriments pour l’aquaculture et l’alimentation animale, caractérisée par une bonne digestibilité et un profil équilibré en acides aminés. Produite selon un contrôle par lot et livrée avec sa documentation analytique.',
-    params: [['Protéines', '65–68 %'], ['Matière grasse', 'Max. 10 %'], ['Humidité', 'Max. 10 %']],
-    uses: ['Alimentation aquacole', 'Alimentation du bétail', 'Alimentation des animaux de compagnie'],
-    packaging: '[Sac / vrac]',
-    shipping: 'Vrac / conteneur'
-  },
-  {
-    name: 'Huile de poisson haut de gamme',
-    code: 'Huile de poisson / lipide marin',
-    img: 'img/fishoil-product.png',
-    alt: 'Huile de poisson haut de gamme',
-    desc: 'Issue de matières premières marines fraîches et riche en EPA et DHA, cette huile est destinée aux aliments aquacoles haut de gamme ainsi qu’à certaines applications techniques. Elle présente une teneur maîtrisée en acides gras libres.',
-    params: [['AGL', 'Max. 3 %'], ['EPA / DHA', 'Élevé'], ['Humidité', 'Max. 1 %']],
-    uses: ['Régimes aquacoles', 'Industries de la nutrition', 'Usages techniques'],
-    packaging: '[Fût / flexitank]',
-    shipping: 'Flexitank / fût'
-  }
-];
-
-const APPS = [
-  ['Aquaculture', 'Les sources de référence en protéines et lipides pour les espèces marines et d’eau douce, au service de la croissance et de l’indice de conversion.', 'Farine + huile', 'img/aquaculture.jpg'],
-  ['Alimentation animale', 'Une protéine hautement digestible destinée aux rations avicoles, bovines et porcines, pour lesquelles l’équilibre en acides aminés et l’appétence sont essentiels.', 'Farine', 'img/animal-feed.jpg'],
-  ['Alimentation des animaux de compagnie', 'Protéines marines et lipides oméga-3 destinés aux aliments secs et humides haut de gamme pour animaux de compagnie.', 'Farine + huile', 'img/pet-nutrition.jpeg'],
-  ['Agriculture', 'Apports azotés organiques et amendements de sol issus des fractions protéiques marines.', 'Farine'],
-  ['Industries de la nutrition', 'Des lipides marins raffinés utilisés comme matières premières dans des applications nutritionnelles à base d’EPA et de DHA, selon les spécifications convenues.', 'Huile'],
-  ['Applications industrielles', 'Utilisation technique des huiles marines et des fractions protéiques dans différentes filières industrielles.', 'Huile']
-];
-
-class Component extends DCLogic {
-  state = {
-    w: typeof window !== 'undefined' ? window.innerWidth : 1440,
-    menu: false,
-    hero: 0,
-    chapter: 0,
-    slide: 0,
-    app: 0,
-    sent: false
-  };
-
-  componentDidMount() {
-    this._onResize = () => this.setState({ w: window.innerWidth });
-    window.addEventListener('resize', this._onResize);
-    this._hero = setInterval(() => this.setState((s) => ({ hero: (s.hero + 1) % HERO.length })), (this.props.heroInterval ?? 6) * 1000);
-    this.autoChapter();
-    this.autoPhase();
-    this.autoApp();
-  }
-
-  componentWillUnmount() {
-    window.removeEventListener('resize', this._onResize);
-    clearInterval(this._hero); clearInterval(this._ch); clearInterval(this._ph); clearInterval(this._ap);
-  }
-
-  autoChapter() {
-    clearInterval(this._ch);
-    this._ch = setInterval(() => this.setState((s) => ({ chapter: (s.chapter + 1) % CHAPTERS.length })), 8000);
-  }
-
-  autoPhase() {
-    clearInterval(this._ph);
-    this._ph = setInterval(() => this.setState((s) => ({ slide: (s.slide + 1) % PHASES.length })), 7000);
-  }
-
-  goChapter(i) { this.setState({ chapter: i }); this.autoChapter(); }
-  goSlide(i) { this.setState({ slide: i }); this.autoPhase(); }
-
-  autoApp() {
-    clearInterval(this._ap);
-    this._ap = setInterval(() => this.setState((s) => ({ app: (s.app + 1) % APPS.length })), 6500);
-  }
-
-  goApp(i) { this.setState({ app: i }); this.autoApp(); }
-  pad(n) { return String(n + 1).padStart(2, '0'); }
-
-  renderVals() {
-    const st = this.state;
-    const isDesktop = st.w >= 1140;
-    return {
-      isDesktop,
-      isMobile: !isDesktop,
-      menuOpen: !isDesktop && st.menu,
-      toggleMenu: () => this.setState((s) => ({ menu: !s.menu })),
-      closeMenu: () => this.setState({ menu: false }),
-
-      heroSlides: HERO.map((h, i) => ({ bg: 'url(' + h[0] + ')', alt: h[1], opacity: i === st.hero ? '1' : '0' })),
-      heroDots: HERO.map((h, i) => ({
-        on: i === st.hero,
-        off: i !== st.hero,
-        select: () => this.setState({ hero: i })
-      })),
-
-      coSlides: CHAPTERS.map((c) => ({ num: c[0], title: c[1], body: c[2], meta: c[3], bg: 'url(' + c[4] + ')', alt: c[5] })),
-      coOffset: (-100 * st.chapter) + '%',
-      coDots: CHAPTERS.map((c, i) => ({
-        label: c[0] + ' ' + c[1],
-        on: i === st.chapter,
-        off: i !== st.chapter,
-        select: () => this.goChapter(i)
-      })),
-      coPrev: () => this.goChapter((st.chapter + CHAPTERS.length - 1) % CHAPTERS.length),
-      coNext: () => this.goChapter((st.chapter + 1) % CHAPTERS.length),
-
-      slides: PHASES.map((p, i) => ({
-        num: this.pad(i),
-        title: p[0],
-        body: p[1],
-        meta: p[2],
-        alt: p[4],
-        bg: p[3] ? 'url(' + p[3] + ')' : 'repeating-linear-gradient(135deg,rgba(6,42,74,0.08) 0 10px,transparent 10px 20px)',
-        slotLabel: p[3] ? '' : 'Emplacement image — ' + p[4],
-        slotColor: p[3] ? 'transparent' : '#2E4A5C'
-      })),
-      slideOffset: (-100 * st.slide) + '%',
-      slideDots: PHASES.map((p, i) => ({
-        num: this.pad(i),
-        on: i === st.slide,
-        off: i !== st.slide,
-        select: () => this.goSlide(i)
-      })),
-      prevSlide: () => this.goSlide((st.slide + PHASES.length - 1) % PHASES.length),
-      nextSlide: () => this.goSlide((st.slide + 1) % PHASES.length),
-
-      productRows: PRODUCTS.map((p, i) => ({
-        num: this.pad(i),
-        name: p.name,
-        code: p.code,
-        alt: p.alt,
-        desc: p.desc,
-        packaging: p.packaging,
-        shipping: p.shipping,
-        stats: p.params.map((r) => ({ k: r[0], v: r[1] })),
-        uses: p.uses.map((u) => ({ name: u })),
-        bgImage: p.img ? 'url(' + p.img + ')' : 'none',
-        hasPhoto: !!p.img,
-        needsPhoto: !p.img,
-        imgOrder: isDesktop && i % 2 === 1 ? 2 : 0,
-        txtOrder: 1
-      })),
-
-
-
-      appSlides: APPS.map((a, i) => ({ num: this.pad(i), name: a[0], body: a[1], product: a[2], alt: a[3] ? a[0] : 'Emplacement image — ' + a[0], bgImage: a[3] ? 'url(' + a[3] + ')' : 'repeating-linear-gradient(135deg,rgba(6,42,74,0.08) 0 10px,transparent 10px 20px)', needsPhoto: !a[3], bgSize: a[3] ? 'cover' : 'auto' })),
-      appOffset: (-100 * st.app) + '%',
-      appDots: APPS.map((a, i) => ({
-        label: this.pad(i) + ' ' + a[0],
-        on: i === st.app,
-        off: i !== st.app,
-        select: () => this.goApp(i)
-      })),
-      appPrev: () => this.goApp((st.app + APPS.length - 1) % APPS.length),
-      appNext: () => this.goApp((st.app + 1) % APPS.length),
-      sent: st.sent,
-      notSent: !st.sent,
-      onSubmit: (ev) => { ev.preventDefault(); this.setState({ sent: true }); },
-      resetForm: () => this.setState({ sent: false })
-    };
-  }
-}
-
-</script>
+  <script src="js/main.js"></script>
 </body>
 </html>
